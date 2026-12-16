@@ -1,0 +1,10 @@
+CÓMO ABRIRLO EN VISUAL STUDIO CODE
+1. Descomprime el ZIP.
+2. En VS Code: Archivo > Abrir carpeta > "invitacion".
+3. Instala la extensión "Live Server" y haz clic en "Go Live" (o abre index.html con doble clic).
+4. Pulsa "Abrir invitación". Para pasar las páginas usa las flechas o desliza con el dedo.
+
+ARCHIVOS
+index.html  -> textos        estilos.css -> colores y diseño
+script.js   -> efectos       audio/musica.mp3 -> música (reemplázala si quieres otra, con el mismo nombre)
+El mapa necesita internet.
