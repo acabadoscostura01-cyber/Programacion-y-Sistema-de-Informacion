@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invitación de Graduación 2026</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="cerrado">
+
+<canvas id="efectos"></canvas>
+<audio id="musica" src="audio/musica.mp3" loop preload="auto"></audio>
+<button id="sonido" aria-label="Activar o pausar la música">♫</button>
+
+<main id="mesa">
+  <div id="mazo">
+<section class="carta crema portada visible" id="portada">
+  <div class="hoja">
+    <div class="logo"><img src="img/logo.png" alt="Logo CETPRO Chupaca"></div>
+    <h1 class="anim">CENTRO DE EDUCACIÓN<br>TÉCNICO PRODUCTIVA<br>“CHUPACA”</h1>
+    <div class="adorno">❦</div>
+    <p class="anim etiqueta">PROGRAMA DE ESTUDIOS:</p>
+    <h2 class="anim oro">PROGRAMACIÓN Y SISTEMAS<br>DE INFORMACIÓN</h2>
+    <div class="birrete"><svg viewBox="0 0 200 140" role="img" aria-label="Birrete y diploma">
+<path d="M55 62v34q45 24 90 0V62z" fill="#5a0b1d" stroke="#d4a838" stroke-width="3"/>
+<path d="M100 12L190 50 100 88 10 50z" fill="#7d142c" stroke="#e9c766" stroke-width="4" stroke-linejoin="round"/>
+<path d="M100 50L38 66v42" fill="none" stroke="#e9c766" stroke-width="4"/><circle cx="100" cy="50" r="6" fill="#fbe7a1"/>
+<path d="M31 106h14l5 28H26z" fill="#d4a838"/>
+<g transform="rotate(-10 140 116)"><rect x="92" y="106" width="96" height="22" rx="11" fill="#fff3d1" stroke="#b8862b" stroke-width="2"/><rect x="132" y="104" width="14" height="26" fill="#8e1a34"/></g></svg></div>
+    <p class="anim titulo-inv">INVITACIÓN DE GRADUACIÓN</p>
+    <button id="abrir" class="boton">✨ Abrir invitación ✨</button>
+  </div>
+</section>
+<section class="carta crema celebra" id="celebra">
+  <div class="hoja">
+    <div class="logo chico"><img src="img/logo.png" alt="Logo CETPRO Chupaca"></div>
+    <p class="anim cursiva-s">Te invitamos a celebrar</p>
+    <p class="anim la">LA</p>
+    <h2 class="anim graduacion">Graduación</h2>
+    <p class="anim etiqueta">DE LOS PROGRAMAS DE ESTUDIOS<br>DE FORMACIÓN TÉCNICA</p>
+    <div class="adorno">❦</div>
+    <div class="pie">
+      <div>
+        <p class="anim cargo"><b>DIRECTOR:</b><br>Mag. AQUILES TAIPE PEREZ</p>
+        <p class="anim cargo"><b>DOCENTE ASESOR:</b><br>Lic. CARLOS SAÚL<br>ALDANA MANYARI</p>
+        <p class="anim egresados">EGRESADOS<span>2026</span></p>
+      </div>
+      <div class="birrete"><svg viewBox="0 0 200 140" role="img" aria-label="Birrete y diploma">
+<path d="M55 62v34q45 24 90 0V62z" fill="#5a0b1d" stroke="#d4a838" stroke-width="3"/>
+<path d="M100 12L190 50 100 88 10 50z" fill="#7d142c" stroke="#e9c766" stroke-width="4" stroke-linejoin="round"/>
+<path d="M100 50L38 66v42" fill="none" stroke="#e9c766" stroke-width="4"/><circle cx="100" cy="50" r="6" fill="#fbe7a1"/>
+<path d="M31 106h14l5 28H26z" fill="#d4a838"/>
+<g transform="rotate(-10 140 116)"><rect x="92" y="106" width="96" height="22" rx="11" fill="#fff3d1" stroke="#b8862b" stroke-width="2"/><rect x="132" y="104" width="14" height="26" fill="#8e1a34"/></g></svg></div>
+    </div>
+  </div>
+</section>
+<section class="carta crema graduados" id="graduados">
+  <div class="hoja">
+    <h2 class="anim oro">PROGRAMACIÓN Y<br>SISTEMAS DE INFORMACIÓN</h2>
+    <div class="adorno">❦</div>
+    <p class="anim etiqueta">LISTA DE GRADUADOS</p>
+    <ol id="lista">
+      <li><b>ALIAGA MEZA,</b> Julio Francis</li>
+      <li><b>BAEZ MIGUEL,</b> Digno Yovani</li>
+      <li><b>CARLOS TTIRA,</b> Ayde Yobana</li>
+      <li><b>CUADROS CURO,</b> Isabel</li>
+      <li><b>GOMEZ HUAYNALAYA,</b> Willington</li>
+      <li><b>HUAYNARUPAY MAYTA,</b> Deisy</li>
+      <li><b>MEDRANO PALMA,</b> Ernesto Fidel</li>
+      <li><b>NUÑEZ TANTAHUILLCA,</b> Jackeline Sheyla</li>
+      <li><b>PARRA YUPARI,</b> Jordan Cesar</li>
+      <li><b>QUISPEALAYA CALIXTO,</b> Nataly Mily</li>
+    </ol>
+  </div>
+</section>
+<section class="carta guindo fecha" id="lugar">
+  <div class="hoja">
+    <p class="anim icono">🎓✨</p>
+    <p class="anim semana">VIERNES</p>
+    <div class="dia oro">18</div>
+    <p class="anim semana">DE DICIEMBRE<br>DE 2026</p>
+    <div class="adorno">❦</div>
+    <p class="anim hora">🕙 10:00 HORAS</p>
+    <div class="adorno">❦</div>
+    <p class="anim semana">📍 LOCAL:</p>
+    <p class="anim local">Salón de Eventos Fiesta</p>
+    <div id="cuenta" class="anim"><div><b id="d">0</b><small>días</small></div><div><b id="h">0</b><small>horas</small></div><div><b id="m">0</b><small>min</small></div><div><b id="s">0</b><small>seg</small></div></div>
+  </div>
+</section>
+<section class="carta guindo llegar" id="ruta">
+  <div class="hoja">
+    <h3 class="anim">¿Cómo llegar?</h3>
+    <p class="anim"><b>Salón de Eventos Fiesta</b><br>Petrona Apolaya, Chupaca</p>
+    <iframe class="anim" title="Mapa del local" loading="lazy"
+      src="https://maps.google.com/maps?q=-12.0692458,-75.2888999&z=17&output=embed"></iframe>
+    <ul class="pasos">
+      <li class="anim"><b>Desde el CETPRO Chupaca</b> (Jr. Grau 498): el local está a unos 700 m en línea recta hacia el sur, en la calle Petrona Apolaya.</li>
+      <li class="anim"><b>Desde Huancayo:</b> toma movilidad hacia Chupaca y, ya en la ciudad, pide que te lleven al Salón de Eventos Fiesta, en Petrona Apolaya.</li>
+      <li class="anim"><b>Con tu celular:</b> toca un botón y Google Maps te guía desde donde estés.</li>
+    </ul>
+    <div><a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=-12.0692458,-75.2888999&travelmode=walking">🚶 A pie</a><a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=-12.0692458,-75.2888999&travelmode=driving">🚗 En auto o taxi</a></div>
+    <p class="anim cursiva-s">¡Te esperamos!</p>
+  </div>
+</section>
+  </div>
+</main>
+<nav id="controles">
+  <button id="antes" aria-label="Página anterior">‹</button>
+  <div id="puntos"></div>
+  <button id="despues" aria-label="Página siguiente">›</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
